@@ -12,6 +12,7 @@
 | [0458-poor-pigs](https://github.com/KunjAgarwal/DSA/tree/master/0458-poor-pigs) |
 | [0486-predict-the-winner](https://github.com/KunjAgarwal/DSA/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/KunjAgarwal/DSA/tree/master/0509-fibonacci-number) |
+| [0728-self-dividing-numbers](https://github.com/KunjAgarwal/DSA/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/KunjAgarwal/DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/KunjAgarwal/DSA/tree/master/0877-stone-game) |
 | [1323-maximum-69-number](https://github.com/KunjAgarwal/DSA/tree/master/1323-maximum-69-number) |
