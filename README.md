@@ -15,6 +15,7 @@
 | [0728-self-dividing-numbers](https://github.com/KunjAgarwal/DSA/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/KunjAgarwal/DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/KunjAgarwal/DSA/tree/master/0877-stone-game) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/KunjAgarwal/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1323-maximum-69-number](https://github.com/KunjAgarwal/DSA/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KunjAgarwal/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KunjAgarwal/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -105,6 +106,7 @@
 | [0496-next-greater-element-i](https://github.com/KunjAgarwal/DSA/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/KunjAgarwal/DSA/tree/master/0771-jewels-and-stones) |
 | [0997-find-the-town-judge](https://github.com/KunjAgarwal/DSA/tree/master/0997-find-the-town-judge) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/KunjAgarwal/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/KunjAgarwal/DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1748-sum-of-unique-elements](https://github.com/KunjAgarwal/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2032-two-out-of-three](https://github.com/KunjAgarwal/DSA/tree/master/2032-two-out-of-three) |
@@ -595,4 +597,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/KunjAgarwal/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/KunjAgarwal/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
