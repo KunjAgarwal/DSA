@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/KunjAgarwal/DSA/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/KunjAgarwal/DSA/tree/master/0029-divide-two-integers) |
+| [0060-permutation-sequence](https://github.com/KunjAgarwal/DSA/tree/master/0060-permutation-sequence) |
 | [0263-ugly-number](https://github.com/KunjAgarwal/DSA/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/KunjAgarwal/DSA/tree/master/0264-ugly-number-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KunjAgarwal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -260,6 +261,7 @@
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/KunjAgarwal/DSA/tree/master/0024-swap-nodes-in-pairs) |
+| [0060-permutation-sequence](https://github.com/KunjAgarwal/DSA/tree/master/0060-permutation-sequence) |
 | [0203-remove-linked-list-elements](https://github.com/KunjAgarwal/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0486-predict-the-winner](https://github.com/KunjAgarwal/DSA/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/KunjAgarwal/DSA/tree/master/0509-fibonacci-number) |
