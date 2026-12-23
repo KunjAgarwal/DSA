@@ -161,6 +161,7 @@
 ## Array
 |  |
 | ------- |
+| [0119-pascals-triangle-ii](https://github.com/KunjAgarwal/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/KunjAgarwal/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0330-patching-array](https://github.com/KunjAgarwal/DSA/tree/master/0330-patching-array) |
 | [0349-intersection-of-two-arrays](https://github.com/KunjAgarwal/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -242,6 +243,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/KunjAgarwal/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/KunjAgarwal/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0119-pascals-triangle-ii](https://github.com/KunjAgarwal/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/KunjAgarwal/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0264-ugly-number-ii](https://github.com/KunjAgarwal/DSA/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/KunjAgarwal/DSA/tree/master/0300-longest-increasing-subsequence) |
