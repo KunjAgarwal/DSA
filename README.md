@@ -32,6 +32,7 @@
 | [2221-find-triangular-sum-of-an-array](https://github.com/KunjAgarwal/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2409-count-days-spent-together](https://github.com/KunjAgarwal/DSA/tree/master/2409-count-days-spent-together) |
 | [2485-find-the-pivot-integer](https://github.com/KunjAgarwal/DSA/tree/master/2485-find-the-pivot-integer) |
+| [2523-closest-prime-numbers-in-range](https://github.com/KunjAgarwal/DSA/tree/master/2523-closest-prime-numbers-in-range) |
 | [2652-sum-multiples](https://github.com/KunjAgarwal/DSA/tree/master/2652-sum-multiples) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/KunjAgarwal/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/KunjAgarwal/DSA/tree/master/3232-find-if-digit-game-can-be-won) |
@@ -499,6 +500,7 @@
 |  |
 | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/KunjAgarwal/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2523-closest-prime-numbers-in-range](https://github.com/KunjAgarwal/DSA/tree/master/2523-closest-prime-numbers-in-range) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/KunjAgarwal/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Backtracking
 |  |
@@ -620,4 +622,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/KunjAgarwal/DSA/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/KunjAgarwal/DSA/tree/master/2523-closest-prime-numbers-in-range) |
+## Sieve Theory
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/KunjAgarwal/DSA/tree/master/2523-closest-prime-numbers-in-range) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/KunjAgarwal/DSA/tree/master/2523-closest-prime-numbers-in-range) |
 <!---LeetCode Topics End-->
