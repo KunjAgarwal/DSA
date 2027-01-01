@@ -138,6 +138,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/KunjAgarwal/DSA/tree/master/0015-3sum) |
 | [0229-majority-element-ii](https://github.com/KunjAgarwal/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/KunjAgarwal/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KunjAgarwal/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -174,6 +175,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/KunjAgarwal/DSA/tree/master/0015-3sum) |
 | [0119-pascals-triangle-ii](https://github.com/KunjAgarwal/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0229-majority-element-ii](https://github.com/KunjAgarwal/DSA/tree/master/0229-majority-element-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/KunjAgarwal/DSA/tree/master/0300-longest-increasing-subsequence) |
@@ -333,6 +335,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/KunjAgarwal/DSA/tree/master/0015-3sum) |
 | [0061-rotate-list](https://github.com/KunjAgarwal/DSA/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/KunjAgarwal/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KunjAgarwal/DSA/tree/master/0345-reverse-vowels-of-a-string) |
