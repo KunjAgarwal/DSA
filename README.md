@@ -110,6 +110,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/KunjAgarwal/DSA/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/KunjAgarwal/DSA/tree/master/0264-ugly-number-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/KunjAgarwal/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KunjAgarwal/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -137,6 +138,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/KunjAgarwal/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/KunjAgarwal/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KunjAgarwal/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/KunjAgarwal/DSA/tree/master/0905-sort-array-by-parity) |
@@ -163,6 +165,7 @@
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/KunjAgarwal/DSA/tree/master/0229-majority-element-ii) |
 | [1748-sum-of-unique-elements](https://github.com/KunjAgarwal/DSA/tree/master/1748-sum-of-unique-elements) |
 | [2029-stone-game-ix](https://github.com/KunjAgarwal/DSA/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KunjAgarwal/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -172,6 +175,7 @@
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/KunjAgarwal/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0229-majority-element-ii](https://github.com/KunjAgarwal/DSA/tree/master/0229-majority-element-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/KunjAgarwal/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0330-patching-array](https://github.com/KunjAgarwal/DSA/tree/master/0330-patching-array) |
 | [0349-intersection-of-two-arrays](https://github.com/KunjAgarwal/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -651,4 +655,8 @@
 |  |
 | ------- |
 | [2523-closest-prime-numbers-in-range](https://github.com/KunjAgarwal/DSA/tree/master/2523-closest-prime-numbers-in-range) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/KunjAgarwal/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
